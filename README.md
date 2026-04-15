@@ -23,6 +23,8 @@ Email Me 👉 ✉️ **amarjeetsaini945602@gmail.com** For Collaboration/Project
   <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
 </div>
 
+![trophy](https://github-profile-trophy.vercel.app/?username=amarjeetwbdev&theme=onedark)
+
 
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.shion.dev/api?username=amarjeetsaini945602-pn&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
